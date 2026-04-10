@@ -1,0 +1,38 @@
+name: kiko_bird
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.11.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flame: ^1.18.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/bird1.png
+    - assets/images/bird2.png
+    - assets/images/bird3.png
+    - assets/images/bird4.png
+    - assets/images/bird5.png
+    - assets/images/bird6.png
+    - assets/images/bird7.png
+    - assets/images/bird8.png
+    - assets/images/ant_red.png
+    - assets/images/ant_black.png
+    - assets/images/background.png
+    - assets/images/KIKO.png
+  fonts:
+    - family: SairaStencil
+      fonts:
+        - asset: assets/fonts/SairaStencil-Italic-VariableFont_wdth,wght.ttf
+        - asset: assets/fonts/SairaStencil-VariableFont_wdth,wght.ttf

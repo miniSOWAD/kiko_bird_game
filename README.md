@@ -1,1 +1,3 @@
-# kiko_bird_game
+# kiko_bird
+
+A new Flutter project.
